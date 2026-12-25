@@ -73,8 +73,8 @@ for updates on its own.
 ## What it reads
 
 Keen only reads files that already exist on your Mac. It never asks for an API key and
-never contacts a server. Work billed through Amazon Bedrock is counted alongside
-Anthropic, and each row shows which of the two it ran on.
+never contacts a server except its own update feed. Work billed through Amazon Bedrock
+is counted alongside Anthropic, and each row shows which of the two it ran on.
 
 Each source is broken down the way that tool organizes work.
 
@@ -178,9 +178,9 @@ recorded. The original transcripts belong to the tools that wrote them and are u
 
 Keen counts the tokens in each turn — input, output, cache writes, and cache reads,
 each at its own rate — and multiplies by the published price for that model. The rate
-card is a JSON file compiled into the app. It currently prices eleven models across
-Anthropic and Amazon Bedrock: Fable 5 and 5.1, Opus 4.5 through 5.5, and Sonnet 4.5
-through 5. It also carries a rate for Haiku, which it prices but leaves out of the
+card is a JSON file compiled into the app. It currently prices fifteen models across
+Anthropic and Amazon Bedrock: Fable 5 through 5.2, Opus 4.5 through 5.6, and Sonnet 4.5
+through 5.6. It also carries a rate for Haiku, which it prices but leaves out of the
 totals — see [Haiku is skipped on purpose](#haiku-is-skipped-on-purpose).
 
 The three-segment bar under the total shows the mix across Fable, Opus, and Sonnet, with
